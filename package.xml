@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>tf2_rs_launch_tests</name>
+  <version>0.1.0</version>
+  <description>Launch tests for tf2_rs</description>
+  <maintainer email="you@todo.com">you</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- For add_launch_test() -->
+  <test_depend>launch_testing_ament_cmake</test_depend>
+  <test_depend>launch_testing_ros</test_depend>
+
+  <!-- We launch static_transform_publisher from tf2_ros -->
+  <test_depend>tf2_ros</test_depend>
+
+  <!-- We run your smoke executable -->
+  <test_depend>tf2_rs</test_depend>
+
+  <test_depend>tf2_rs_smoke_node</test_depend>
+  <test_depend>tf2_rs_test_utils</test_depend>
+
+
+
+  <!-- pytest is used under the hood for launch tests -->
+  <test_depend>python3-pytest</test_depend>
+
+</package>
